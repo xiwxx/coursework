@@ -1,0 +1,7 @@
+streamlit>=1.30
+numpy>=1.24
+sympy>=1.12
+plotly>=5.18
+pillow>=10.0
+kaleido>=0.2.1
+python-docx>=1.1
